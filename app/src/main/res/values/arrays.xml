@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Opciones del Spinner de estado de lectura (Editar libro) -->
+    <string-array name="estados_lectura">
+        <item>Por leer</item>
+        <item>Leyendo</item>
+        <item>Leído</item>
+    </string-array>
+
+    <!-- Opciones del Spinner de rol (Nuevo usuario) -->
+    <string-array name="roles_usuario">
+        <item>Lector</item>
+        <item>Administrador</item>
+    </string-array>
+
+</resources>

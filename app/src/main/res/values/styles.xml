@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Columna de metadatos en el Detalle -->
+    <style name="MetaColumna">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="MetaLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/gris_texto</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:letterSpacing">0.03</item>
+    </style>
+
+    <style name="MetaValor">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/marron_texto</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_marginTop">2dp</item>
+    </style>
+
+    <!-- Título de libro en tipografía serif elegante (como los mockups) -->
+    <style name="TituloSerif">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/marron_texto</item>
+    </style>
+
+    <!-- Encabezado grande serif de pantalla -->
+    <style name="TituloPantallaSerif">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/marron_texto</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+
+    <!-- Etiqueta de sección (SINOPSIS, MIS NOTAS...) -->
+    <style name="SeccionLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/gris_texto</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:layout_marginTop">20dp</item>
+        <item name="android:layout_marginBottom">6dp</item>
+    </style>
+
+</resources>

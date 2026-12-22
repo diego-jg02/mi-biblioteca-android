@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crema_fondo"
+    tools:context=".ui.PerfilFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mi Perfil"
+            style="@style/TituloSerif"
+            android:textSize="28sp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Avatar (foto o inicial) con badge de cámara para cambiarla -->
+        <FrameLayout
+            android:layout_width="112dp"
+            android:layout_height="112dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardAvatar"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                app:cardCornerRadius="50dp"
+                app:cardElevation="3dp">
+
+                <TextView
+                    android:id="@+id/tvAvatar"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_portada_flat_circle"
+                    android:gravity="center"
+                    android:text="D"
+                    android:textColor="@color/white"
+                    android:textSize="40sp"
+                    android:textStyle="bold"
+                    android:fontFamily="serif" />
+
+                <ImageView
+                    android:id="@+id/ivAvatarFoto"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone"
+                    android:contentDescription="Foto de perfil" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <ImageView
+                android:id="@+id/btnCambiarFoto"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_gravity="bottom|end"
+                android:background="@drawable/bg_circle_terracota"
+                android:padding="8dp"
+                android:src="@drawable/ic_camera"
+                app:tint="@color/white"
+                android:contentDescription="Cambiar foto" />
+        </FrameLayout>
+
+        <!-- Rol (solo lectura) -->
+        <TextView
+            android:id="@+id/tvRol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_badge_estado"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="4dp"
+            android:text="Lector"
+            android:textColor="@color/azul_suave"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp" />
+
+        <!-- Tarjeta: Mis datos (editables aquí mismo) -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mis datos"
+                    android:textColor="@color/marron_texto"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="12dp" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilNombrePerfil"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Nombre"
+                    app:boxStrokeColor="@color/terracota"
+                    app:hintTextColor="@color/terracota"
+                    app:startIconDrawable="@drawable/ic_perfil"
+                    app:startIconTint="@color/gris_texto">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etNombrePerfil"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textPersonName"
+                        android:textColor="@color/marron_texto" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilEmailPerfil"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Correo electrónico"
+                    app:boxStrokeColor="@color/terracota"
+                    app:hintTextColor="@color/terracota"
+                    app:startIconDrawable="@android:drawable/ic_dialog_email"
+                    app:startIconTint="@color/gris_texto">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etEmailPerfil"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textEmailAddress"
+                        android:textColor="@color/marron_texto" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnGuardarPerfil"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="16dp"
+                    android:text="Guardar cambios"
+                    android:textColor="@color/white"
+                    app:icon="@drawable/ic_check"
+                    app:iconTint="@color/white"
+                    app:iconGravity="textStart"
+                    app:backgroundTint="@color/terracota"
+                    app:cornerRadius="14dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Tarjeta: Resumen de lectura -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardBackgroundColor="@color/white"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Resumen de lectura"
+                    android:textColor="@color/marron_texto"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="14dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <LinearLayout style="@style/MetaColumna" android:gravity="center">
+                        <TextView android:id="@+id/tvPerfilTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="@color/terracota" android:textSize="24sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Libros" android:textColor="@color/gris_texto" android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/MetaColumna" android:gravity="center">
+                        <TextView android:id="@+id/tvPerfilLeidos" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="@color/verde_leido" android:textSize="24sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Leídos" android:textColor="@color/gris_texto" android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/MetaColumna" android:gravity="center">
+                        <TextView android:id="@+id/tvPerfilFavoritos" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="@color/ambar" android:textSize="24sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Favoritos" android:textColor="@color/gris_texto" android:textSize="12sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Botón: acceso al panel admin (solo visible si el usuario es admin) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPanelAdmin"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="24dp"
+            android:text="Panel de administrador"
+            android:textColor="@color/terracota"
+            app:strokeColor="@color/terracota"
+            app:cornerRadius="14dp"
+            android:visibility="gone" />
+
+        <!-- Botón: cerrar sesión -->
+        <TextView
+            android:id="@+id/btnCerrarSesion"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_btn_terracota"
+            android:gravity="center"
+            android:text="Cerrar sesión"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:elevation="2dp" />
+
+    </LinearLayout>
+</ScrollView>

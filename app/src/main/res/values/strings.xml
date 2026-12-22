@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Mi Biblioteca</string>
+
+    <!-- Login -->
+    <string name="login_titulo">Mi Biblioteca</string>
+    <string name="login_subtitulo">Inicia sesión para gestionar tus libros</string>
+    <string name="login_email">Correo electrónico</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_boton">Iniciar sesión</string>
+    <string name="login_sin_cuenta">¿No tienes cuenta? </string>
+    <string name="login_registrate">Regístrate</string>
+
+    <!-- Mensajes de validación -->
+    <string name="error_email_vacio">El correo es obligatorio</string>
+    <string name="error_email_invalido">Correo no válido</string>
+    <string name="error_password_vacio">La contraseña es obligatoria</string>
+    <string name="error_credenciales">Correo o contraseña incorrectos</string>
+</resources>

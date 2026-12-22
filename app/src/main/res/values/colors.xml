@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta "Mi Biblioteca" (tonos cálidos de los mockups) -->
+    <color name="terracota">#B5533A</color>
+    <color name="terracota_oscuro">#8A3F2C</color>
+    <color name="crema_fondo">#F5EFE6</color>
+    <color name="crema_tarjeta">#FFFFFF</color>
+    <color name="marron_texto">#4E342E</color>
+    <color name="gris_texto">#7A6E63</color>
+    <color name="verde_leido">#2E7D5B</color>
+    <color name="azul_suave">#3E5C76</color>
+    <color name="ambar">#C77D33</color>
+    <color name="borde_suave">#D8CBB8</color>
+</resources>

@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rootDetalle"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crema_fondo"
+    android:clipToPadding="false"
+    tools:context=".DetalleActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Encabezado con portada -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:background="@drawable/bg_header_detalle">
+
+            <ImageView
+                android:id="@+id/btnVolver"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="top|start"
+                android:layout_margin="16dp"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                app:tint="@color/white"
+                android:contentDescription="Volver" />
+
+            <ImageView
+                android:id="@+id/btnFavorito"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="top|end"
+                android:layout_margin="16dp"
+                android:src="@drawable/ic_favoritos"
+                app:tint="@color/white"
+                android:contentDescription="Favorito" />
+
+            <TextView
+                android:id="@+id/tvPortada"
+                android:layout_width="110dp"
+                android:layout_height="150dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_portada"
+                android:elevation="6dp"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Título"
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                android:fontFamily="serif"
+                android:textStyle="bold" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvTitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Título del libro"
+                style="@style/TituloSerif"
+                android:textSize="26sp" />
+
+            <TextView
+                android:id="@+id/tvAutor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Autor"
+                android:textColor="@color/gris_texto"
+                android:textSize="15sp"
+                android:layout_marginTop="2dp"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Metadatos -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="4">
+
+                <LinearLayout style="@style/MetaColumna">
+                    <TextView style="@style/MetaLabel" android:text="EDITORIAL" />
+                    <TextView android:id="@+id/tvEditorial" style="@style/MetaValor" android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/MetaColumna">
+                    <TextView style="@style/MetaLabel" android:text="AÑO" />
+                    <TextView android:id="@+id/tvAnio" style="@style/MetaValor" android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/MetaColumna">
+                    <TextView style="@style/MetaLabel" android:text="PÁGINAS" />
+                    <TextView android:id="@+id/tvPaginas" style="@style/MetaValor" android:text="—" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/MetaColumna">
+                    <TextView style="@style/MetaLabel" android:text="GÉNERO" />
+                    <TextView android:id="@+id/tvGenero" style="@style/MetaValor" android:text="—" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Estado + progreso -->
+            <TextView
+                android:id="@+id/tvEstado"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_badge_estado"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="4dp"
+                android:text="Leyendo"
+                android:textColor="@color/verde_leido"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginTop="18dp" />
+
+            <TextView
+                android:id="@+id/tvProgreso"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pág. 0 de 0"
+                android:textColor="@color/gris_texto"
+                android:textSize="13sp"
+                android:layout_marginTop="8dp" />
+
+            <ProgressBar
+                android:id="@+id/progressLibro"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:progress="30"
+                android:progressTint="@color/terracota" />
+
+            <!-- Valoración -->
+            <TextView style="@style/SeccionLabel" android:text="MI VALORACIÓN" />
+            <TextView
+                android:id="@+id/tvValoracion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="★★★★★"
+                android:textColor="@color/ambar"
+                android:textSize="22sp" />
+
+            <!-- Notas -->
+            <TextView style="@style/SeccionLabel" android:text="MIS NOTAS" />
+            <TextView
+                android:id="@+id/tvNotas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sin notas."
+                android:textColor="@color/marron_texto"
+                android:textSize="14sp"
+                android:lineSpacingExtra="3dp" />
+
+            <!-- Sinopsis -->
+            <TextView style="@style/SeccionLabel" android:text="SINOPSIS" />
+            <TextView
+                android:id="@+id/tvSinopsis"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sin sinopsis."
+                android:textColor="@color/marron_texto"
+                android:textSize="14sp"
+                android:lineSpacingExtra="3dp" />
+
+            <!-- Botones -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="28dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEditar"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="Editar"
+                    android:textColor="@color/white"
+                    app:backgroundTint="@color/terracota"
+                    app:cornerRadius="14dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEliminar"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:text="Eliminar"
+                    android:textColor="#C0392B"
+                    app:strokeColor="#C0392B"
+                    app:cornerRadius="14dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
