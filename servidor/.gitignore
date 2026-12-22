@@ -1,0 +1,8 @@
+# Dependencias de Node (NO se suben al repo)
+node_modules/
+
+# Variables de entorno con la contraseña de la BD (NO se suben)
+.env
+
+# Logs
+*.log
